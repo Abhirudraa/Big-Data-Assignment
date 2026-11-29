@@ -2,7 +2,7 @@ from pyspark.sql import SparkSession
 from pyspark.sql.functions import window, col, from_json
 from pyspark.sql.types import StructType, StructField, StringType
 
-KAFKA_BOOTSTRAP = "10.160.0.6:9092"
+KAFKA_BOOTSTRAP = "10.160.0.10:9092"
 KAFKA_TOPIC = "streaming-topic"
 
 PROJECT_ID = "project-df614751-5062-4d69-80f"
