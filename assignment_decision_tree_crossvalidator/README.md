@@ -1,6 +1,3 @@
-cd ~/Big-Data-Assignment/assignment_decision_tree_crossvalidator
-
-cat > README.md <<'EOF'
 # Decision Tree Classification with CrossValidator on GCP
 
 ## 1. Project Overview
