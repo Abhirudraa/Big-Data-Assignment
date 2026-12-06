@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Large MNIST datasets (already stored in GCS)
+/data/mnist-train
+/data/mnist-test
+/data/mnist-train.bz2
+/data/mnist-test.bz2
+
+# Generated model and prediction artifacts
+/model/*
+!/model/README.txt
+/predictions/*
+!/predictions/README.txt
+/logs/*
+!/logs/README.txt
