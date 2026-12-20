@@ -46,4 +46,4 @@
 
 **Purpose of Usage:** Debugging and code refinement (Kafka advertised listener, streaming checkpoint location on HDFS, JSON field mismatch between producer and consumer, append mode with watermark, producer stage-wise logging) and README documentation.
 
-**Reference:** Anthropic. (2026). *Claude* [Large language model]. https://claude.ai/
+**Reference:** Anthropic. (2026). *Claude* [Large language model]. https://claude.ai/share/776330e4-f261-45e5-9fca-1ebd5cee1700
