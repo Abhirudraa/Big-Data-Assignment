@@ -12,7 +12,8 @@ from pyspark.sql.functions import (
     last, row_number, struct, to_json,
 )
 
-INPUT = "gs://oppe2-streaming-project-df614751-5062-4d69-80f/raw/globalAirQuality.csv"
+import sys
+INPUT = sys.argv[1] if len(sys.argv) > 1 else "gs://oppe2-streaming-project-df614751-5062-4d69-80f/raw/globalAirQuality.csv"
 BROKER = "10.160.0.17:9092"
 TOPIC = "air-quality-topic"
 METRICS = ["aqi", "pm25", "pm10", "no2", "so2", "o3", "co"]
